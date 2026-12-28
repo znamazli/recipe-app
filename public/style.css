@@ -1,0 +1,80 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  padding: 40px 20px;
+  min-height: 100vh;
+  background: #bfe3ff;
+  font-family: "Baloo 2", sans-serif;
+}
+
+h1 {
+  margin: 0 0 24px;
+  text-align: center;
+  color: #062a8f;
+  font-size: 56px;
+  font-weight: 800;
+}
+
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 400px;
+  margin: 0 auto 40px;
+}
+
+input, form button {
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  font: inherit;
+}
+
+form button {
+  background: #062a8f;
+  color: white;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+
+#list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, 200px);
+  justify-content: center;
+  gap: 20px;
+  padding: 0;
+  list-style: none;
+}
+
+#list li {
+  display: flex;
+  flex-direction: column;
+  width: 200px;
+  height: 200px;
+  padding: 16px;
+  background: white;
+  color: #062a8f;
+  box-shadow: 6px 6px 0 #7fbdf0;
+}
+
+#list h2 { margin: 0; font-size: 20px; }
+
+#list p {
+  flex: 1;
+  margin: 6px 0;
+  overflow: auto;
+  overflow-wrap: anywhere;
+}
+
+#list button {
+  align-self: flex-end;
+  border: none;
+  border-radius: 6px;
+  padding: 4px 12px;
+  background: #062a8f;
+  color: white;
+  cursor: pointer;
+}
